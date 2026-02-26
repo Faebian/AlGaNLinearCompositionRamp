@@ -1,0 +1,7 @@
+C:\UnicornOne\Plugins\Workbooks\AlGaNLinearCompositionRamp.dll
+C:\UnicornOne\Plugins\Workbooks\AlGaNLinearCompositionRamp.pdb
+C:\Users\Bizmuth\source\repos\AlGaNLinearCompositionRamp\AlGaNLinearCompositionRamp\obj\Debug\AlGaNLinearCompositionRamp.csproj.AssemblyReference.cache
+C:\Users\Bizmuth\source\repos\AlGaNLinearCompositionRamp\AlGaNLinearCompositionRamp\obj\Debug\AlGaNLinearCompositionRamp.csproj.CoreCompileInputs.cache
+C:\Users\Bizmuth\source\repos\AlGaNLinearCompositionRamp\AlGaNLinearCompositionRamp\obj\Debug\AlGaNLinearCompositionRamp.dll
+C:\Users\Bizmuth\source\repos\AlGaNLinearCompositionRamp\AlGaNLinearCompositionRamp\obj\Debug\AlGaNLinearCompositionRamp.pdb
+C:\UnicornOne\Plugins\Workbooks\AlGaNLinearCompositionRamp.dll.config

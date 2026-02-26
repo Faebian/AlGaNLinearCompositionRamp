@@ -1,0 +1,55 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Bizmuth\\source\\repos\\AlGaNLinearCompositionRamp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{226AB8B8-EFEF-4445-9D99-005AB6D2A722}|AlGaNLinearCompositionRamp\\AlGaNLinearCompositionRamp.csproj|c:\\users\\bizmuth\\source\\repos\\alganlinearcompositionramp\\alganlinearcompositionramp\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{226AB8B8-EFEF-4445-9D99-005AB6D2A722}|AlGaNLinearCompositionRamp\\AlGaNLinearCompositionRamp.csproj|solutionrelative:alganlinearcompositionramp\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|AlGaNLinearCompositionRamp||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{226AB8B8-EFEF-4445-9D99-005AB6D2A722}|AlGaNLinearCompositionRamp\\AlGaNLinearCompositionRamp.csproj|c:\\users\\bizmuth\\source\\repos\\alganlinearcompositionramp\\alganlinearcompositionramp\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|a54ad834-9219-4aa6-b589-607af21c3e26"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AlGaNLinearCompositionRamp",
+              "DocumentMoniker": "C:\\Users\\Bizmuth\\source\\repos\\AlGaNLinearCompositionRamp\\AlGaNLinearCompositionRamp\\AlGaNLinearCompositionRamp.csproj",
+              "RelativeDocumentMoniker": "AlGaNLinearCompositionRamp\\AlGaNLinearCompositionRamp.csproj",
+              "ToolTip": "C:\\Users\\Bizmuth\\source\\repos\\AlGaNLinearCompositionRamp\\AlGaNLinearCompositionRamp\\AlGaNLinearCompositionRamp.csproj",
+              "RelativeToolTip": "AlGaNLinearCompositionRamp\\AlGaNLinearCompositionRamp.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-25T12:11:26.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Bizmuth\\source\\repos\\AlGaNLinearCompositionRamp\\AlGaNLinearCompositionRamp\\Class1.cs",
+              "RelativeDocumentMoniker": "AlGaNLinearCompositionRamp\\Class1.cs",
+              "ToolTip": "C:\\Users\\Bizmuth\\source\\repos\\AlGaNLinearCompositionRamp\\AlGaNLinearCompositionRamp\\Class1.cs*",
+              "RelativeToolTip": "AlGaNLinearCompositionRamp\\Class1.cs*",
+              "ViewState": "AgIAAAQBAAAAAAAAAAAMwBcBAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T12:03:49.601Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
